@@ -8,9 +8,9 @@ The PCB is a little Near Field Contact circuit. Basically your phone sends out m
 
 ## The design
 
-![PCB design screenshot 1](https://cdn.hackclub.com/01a285a8-00f7-7b34-a2d9-215644082628/Screenshot%202026-12-17%20at%2012.18.27%E2%80%AFPM.png)
+![PCB design screenshot 1](https://cdn.hackclub.com/01a28694-a0ad-7ce1-8b25-058d19cbe0dc/schematic%20view.png)
 
-![PCB design screenshot 2](https://cdn.hackclub.com/01a285a7-698b-7a43-a5f2-31e281e1d1c7/Screenshot%202026-12-17%20at%2012.17.48%E2%80%AFPM.png)
+![PCB design screenshot 2](https://cdn.hackclub.com/01a28694-9ff7-717e-9707-ad3c104f3fe0/PCB%20view.png)
 
 ## BOM
 
